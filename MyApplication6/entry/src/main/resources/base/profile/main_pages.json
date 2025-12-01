@@ -1,0 +1,11 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/ClassroomList",
+    "pages/SelectClassroom",
+    "pages/SelectTime",
+    "pages/AddBooking",
+    "pages/ClassroomDetail",
+    "pages/EditBooking"
+  ]
+}
